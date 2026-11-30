@@ -1,4 +1,3 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
@@ -9,7 +8,19 @@
   </url>
 
   <url>
-    <loc>https://thakurnakul01.github.io/Nakul-Digital-Works/academy.html</loc>
+    <loc>https://thakurnakul01.github.io/Nakul-Digital-Works/services.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://thakurnakul01.github.io/Nakul-Digital-Works/meta-ads.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://thakurn01.github.io/Nakul-Digital-Works/academy.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
