@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Our Services | Nakul Digital Works</title>
+  <meta name="description" content="Explore digital marketing, Meta Ads, SEO, website development, graphic design, branding and more at Nakul Digital Works, Meerut.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #080808;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #101010;
+      border-bottom: 1px solid #b8860b;
+      padding: 18px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand img {
+      width: 65px;
+      height: 65px;
+      object-fit: contain;
+    }
+
+    .brand h2 {
+      color: #ffc533;
+      font-size: 19px;
+    }
+
+    .brand p {
+      color: #ccc;
+      font-size: 12px;
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #ffc533;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 85px 20px 65px;
+      background: radial-gradient(ellipse at top, #302300, #080808 65%);
+    }
+
+    .tagline {
+      color: #ffc533;
+      letter-spacing: 2px;
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 55px);
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      color: #ffc533;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      color: #c5c5c5;
+    }
+
+    .services {
+      padding: 65px 7%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+      font-size: 34px;
+      color: #ffc533;
+    }
+
+    .section-title p {
+      color: #aaa;
+      margin-top: 8px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+
+    .service-card {
+      background: #141414;
+      border: 1px solid #333;
+      border-radius: 13px;
+      padding: 28px 23px;
+      transition: 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      border-color: #ffc533;
+      box-shadow: 0 8px 25px #ffc53318;
+    }
+
+    .service-number {
+      color: #ffc533;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .service-card h3 {
+      margin: 13px 0;
+      font-size: 20px;
+    }
+
+    .service-card p {
+      color: #aaa;
+      font-size: 14px;
+      min-height: 68px;
+    }
+
+    .service-card a {
+      display: inline-block;
+      margin-top: 18px;
+      color: #ffc533;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .cta {
+      margin: 20px 7% 70px;
+      padding: 55px 20px;
+      text-align: center;
+      border: 1px solid #8d6800;
+      border-radius: 15px;
+      background: linear-gradient(120deg, #191300, #101010);
+    }
+
+    .cta h2 {
+      color: #ffc533;
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .cta p {
+      color: #ccc;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #ffc533;
+      color: #080808;
+      padding: 13px 25px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #101010;
+      border-top: 1px solid #333;
+      text-align: center;
+      padding: 30px 15px;
+      color: #aaa;
+      font-size: 13px;
+    }
+
+    footer strong {
+      color: #ffc533;
+    }
+
+    footer a {
+      color: #ffc533;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        justify-content: center;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      .hero {
+        padding-top: 60px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="brand">
+      <img src="assets/ndw-logo.png" alt="Nakul Digital Works Official Logo">
+      <div>
+        <h2>NAKUL DIGITAL WORKS</h2>
+        <p>Your Growth is Our Aim</p>
+      </div>
+    </div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="meta-ads.html">Meta Ads</a>
+      <a href="academy.html">NDW Academy</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="tagline">YOUR GROWTH IS OUR AIM</div>
+    <h1>Our <span>Services</span></h1>
+    <p>
+      Everything your business needs to grow digitally.
+      Explore our services and let's build your brand together
+      with Nakul Digital Works.
+    </p>
+  </section>
+
+  <section class="services">
+    <div class="section-title">
+      <h2>What We Offer</h2>
+      <p>Creative solutions. Digital strategy. Business growth.</p>
+    </div>
+
+    <div class="service-grid">
+
+      <div class="service-card">
+        <span class="service-number">01 / MARKETING</span>
+        <h3>Digital Marketing</h3>
+        <p>Grow your business online with digital strategies and targeted promotions.</p>
+        <a href="https://wa.me/919719008914?text=I%20want%20to%20enquire%20about%20Digital%20Marketing">Get a Quote →</a>
+      </div>
+
+      <div class="service-card">
+        <span class="service-number">02 / ADVERTISING</span>
+        <h3>Meta Ads</h3>
+        <p>Facebook and Instagram advertising, campaign management and lead generation.</p>
+        <a href="meta-ads.html">Explore Service →</a>
+      </div>
+
+      <div class="service-card">
+        <span class="service-number">03 / SOCIAL MEDIA</span>
+        <h3>Social Media Management</h3>
+        <p>Build your online presence with content planning, creative posts and account management.</p>
+        <a href="https://wa.me/919719008914?text=I%20want%20Social%20Media%20Management%20services">Get a Quote →</a>
+      </div>
+
+      <div class="service-card">
+        <span class="service-number">04 / DEVELOPMENT</span>
+        <h3>Website Development</h3>
+        <p>Professional and responsive websites for businesses, brands and personal portfolios.</p>
+        <a href="https://wa.me/919719008914?text=I%20want%20Website%20Development%20services">Get a Quote →</a>
+      </div>
+
+      <div class="service-card">
+        <span class="service-number">05 / SEARCH</span>
+        <h3>SEO Services</h3>
+        <p>Improve your website visibility and help customers discover your business through search.</p>
+        <a href="https://wa.me/919719008914?text=I%20want%20SEO%20services">Get a Quote →</a>
+      </div>
+
+      <div class="service-card">
+        <span class="service-number">06 / CREATIVE</span>
+        <h3>Graphic Design & Branding</h3>
+        <p>Creative designs, business identity, social media graphics and brand visuals.</p>
+        <a href="https://wa.me/919719008914?text=I%20want%20Graphic%20Design%20and%20Branding%20services">Get a Quote →</a>
+      </div>
+
+      <div class="service-card">
+        <span class="service-number">07 / INVITATIONS</span>
+        <h3>Digital Invitations</h3>
+        <p>Beautiful digital wedding invitations and interactive invitation experiences.</p>
+        <a href="https://wa.me/919719008914?text=I%20want%20a%20Digital%20Wedding%20Invitation">Get a Quote →</a>
+      </div>
+
+      <div class="service-card">
+        <span class="service-number">08 / PROMOTION</span>
+        <h3>Video Ads & Promotion</h3>
+        <p>Promotional video creatives and digital advertising content for your business.</p>
+        <a href="https://wa.me/919719008914?text=I%20want%20Video%20Ads%20and%20Promotion%20services">Get a Quote →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Ready to Grow Your Business?</h2>
+    <p>Tell us about your project. We'll help you find the right digital solution.</p>
+    <a class="btn" href="https://wa.me/919719008914?text=Hello%20NDW%2C%20I%20want%20to%20discuss%20your%20services.">
+      Get a Custom Quote
+    </a>
+  </section>
+
+  <footer>
+    <strong>NAKUL DIGITAL WORKS</strong>
+    <p>Your Growth is Our Aim</p>
+    <p>Meerut, Uttar Pradesh, India</p>
+    <p>
+      <a href="https://www.instagram.com/nakul_digital_works/">Instagram</a>
+      <a href="https://www.facebook.com/Nakuldigitalworks/">Facebook</a>
+      <a href="index.html">Home</a>
+    </p>
+    <p>© 2026 Nakul Digital Works. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
