@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://thakurnakul01.github.io/Nakul-Digital-Works/sitemap.xml
